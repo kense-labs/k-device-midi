@@ -1,6 +1,6 @@
 package {
     name = "device_midi"
-    version = "0.1.1"
+    version = "0.1.2"
     license = "MIT"
     edition = "2026"
     description = "K1136 K 电子乐器消息 (系统互操作 / 设备接口)"
