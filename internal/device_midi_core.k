@@ -1,4 +1,4 @@
-namespace core;
+namespace device_midi_core;
 
 import std;
 

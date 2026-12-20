@@ -1,7 +1,7 @@
 namespace device_midi;
 
 import std;
-import .internal.core;
+import .internal.device_midi_core;
 
 struct MidiMessage {
     ok:      bool = false,
@@ -23,7 +23,7 @@ fn decode_message(msg: const u8[:]) -> MidiMessage {
         return MidiMessage { ok: false, rc: 1, .. };
     }
     let st: i64 = msg[0];
-    let k = core::status_kind(st);
+    let k = device_midi_core::status_kind(st);
     if k == 0 {
         return MidiMessage { ok: false, rc: 1, .. };
     }
