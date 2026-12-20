@@ -1,6 +1,6 @@
 # k-device-midi
 
-K1136 · 电子乐器消息 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1136 · 电子乐器消息 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 MIDI 1.0 通道语音消息解码器，解析 NoteOff(0x8n)/NoteOn(0x9n)/CC(0xBn) 与通道号，拒绝数据字节最高位置 1 的非法消息。
 
@@ -11,7 +11,7 @@ MIDI 1.0 通道语音消息解码器，解析 NoteOff(0x8n)/NoteOn(0x9n)/CC(0xBn
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import device_midi;`：
 
 ```sh
-k add kense-labs/k-device-midi --version "^0.1.0"
+k add kense-labs/k-device-midi --version "^0.1.1"
 k lock
 k audit
 ```
