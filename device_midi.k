@@ -12,13 +12,13 @@ struct MidiMessage {
     data2:   i64  = 0,
 }
 
-fn midi_diagnostic(rc: i64) -> const u8[:] {
+inline fn midi_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid MIDI message length or status byte"; }
     return "MIDI data byte exceeds 7-bit range (0..127)";
 }
 
-fn decode_message(msg: const u8[:]) -> MidiMessage {
+inline fn decode_message(msg: const u8[:]) -> MidiMessage {
     if msg.len != 3 {
         return MidiMessage { ok: false, rc: 1, .. };
     }
